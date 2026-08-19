@@ -11,18 +11,19 @@ gender=input()
 print("enter your height")
 height=float(input())
 print("enter your fav number")
-fav_num=int(input())
+height=int(input())
 
 print("here all your data ")
+print(f"name is : {name} type: {type(name)} address:{id(name)}")
+print(f"age is : {age} type: {type(age)} address:{id(age)}")
+print(f"gender is : {gender} type: {type(gender)} address:{id(gender)}")
+print(f"height is : {height} type: {type(height)} address:{id(height)}")
+print(f"favnumber is : {height} type: {type(height)} address:{id(height)}")
 
-print("your full name is: ",name)
-print("your age is:",age)
-print("your gender is:",gender)
-print("your height is:",height)
-print("your fav number is:",fav_num)
 current_year=2026
 date=current_year-age 
-print("your birth date based on your age:",date)
+print(f"birth date  is : {date} type: {type(date)} address:{id(date)}")
+
 
 
 

@@ -1,38 +1,41 @@
-this file is about accepting the user data and print tha data 
-also print the birth date of user by calculating user age 
+Python Exam Project
+📌 About
 
-print("hello",wel_come)
-print("please enter your personal inforamtion as below ask")
-print("enter your full name..")
-name=input()
-print("enter your age")
-age=int(input())
-print("enter your gender")
-gender=input()
-print("enter your height")
-height=float(input())
-print("enter your fav number")
-fav_num=int(input())
+This repository contains a Python project created for practice and examination purposes. It demonstrates basic Python programming concepts, including program structure, logic, input/output, and problem-solving.
 
+🛠️ Technologies Used
+Python 3
+Git
+GitHub
+📂 Project Structure
+exam/
+├── README.md
+└── <Python files>
 
+🚀 How to Run
+Install Python 3 on your computer.
+Clone this repository:
+git clone <repository-url>
 
-this code accept the user data like name,age,gender,height,favnumber
+Open the project folder:
+cd exam
 
-print("your full name is: ",name)
-print("your age is:",age)
-print("your gender is:",gender)
-print("your height is:",height)
-print("your fav number is:",fav_num)
+Run the Python program:
+python <filename>.py
 
-this code print the full information of user 
+💡 Features
+Simple and easy-to-understand Python code
+Demonstrates fundamental programming concepts
+Suitable for Python practice and learning
+Can be extended with additional programs and features
+🎯 Purpose
 
-current_year=2026
-date=current_year-age 
+The main purpose of this project is to practice Python programming and maintain the code using Git and GitHub.
 
+👨‍💻 Author
 
-this code calculate the birth date of user based on user age 
+Python Student Project
 
+📄 License
 
-print("thank you for giving your personal informatino to us...")
-
-this code thank tha user for data submisiion 
+This project is created for educational and learning purposes.

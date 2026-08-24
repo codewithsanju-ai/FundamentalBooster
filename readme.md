@@ -1,4 +1,4 @@
-# 🎓 Student Personal Information Program
+# 🎓  Personal Information Program
 
 A simple **Python beginner project** that collects personal information from a user, stores the values in variables, displays their data types and memory addresses, and calculates an approximate birth year from their age.
 
